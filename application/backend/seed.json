@@ -1,0 +1,105 @@
+{
+  "kamar": [
+    {
+      "id": "K01",
+      "nomor": "101",
+      "lantai": 1
+    },
+    {
+      "id": "K02",
+      "nomor": "102",
+      "lantai": 1
+    },
+    {
+      "id": "K03",
+      "nomor": "201",
+      "lantai": 2
+    },
+    {
+      "id": "K04",
+      "nomor": "202",
+      "lantai": 2
+    },
+    {
+      "id": "K05",
+      "nomor": "301",
+      "lantai": 3
+    }
+  ],
+  "fasilitas": [
+    {
+      "id": "F01",
+      "kamarId": "K01",
+      "nama": "Kipas angin"
+    },
+    {
+      "id": "F02",
+      "kamarId": "K02",
+      "nama": "Lampu plafon"
+    },
+    {
+      "id": "F03",
+      "kamarId": "K01",
+      "nama": "Keran wastafel"
+    },
+    {
+      "id": "F04",
+      "kamarId": "K03",
+      "nama": "Pintu kamar"
+    },
+    {
+      "id": "F05",
+      "kamarId": "K04",
+      "nama": "AC"
+    },
+    {
+      "id": "F06",
+      "kamarId": "K05",
+      "nama": "Lampu meja"
+    }
+  ],
+  "laporan": [
+    {
+      "id": "L01",
+      "fasilitasId": "F01",
+      "deskripsi": "Putaran kipas melemah meskipun kecepatan sudah maksimal.",
+      "tanggalLapor": "2026-11-16",
+      "status": "Dalam Penanganan"
+    },
+    {
+      "id": "L02",
+      "fasilitasId": "F02",
+      "deskripsi": "Lampu plafon berkedip saat dinyalakan.",
+      "tanggalLapor": "2026-11-17",
+      "status": "Belum Ditangani"
+    },
+    {
+      "id": "L03",
+      "fasilitasId": "F03",
+      "deskripsi": "Keran terus menetes setelah ditutup. Seal keran sudah diganti.",
+      "tanggalLapor": "2026-11-15",
+      "status": "Selesai"
+    },
+    {
+      "id": "L04",
+      "fasilitasId": "F04",
+      "deskripsi": "Engsel pintu berbunyi dan daun pintu sulit ditutup.",
+      "tanggalLapor": "2026-11-20",
+      "status": "Belum Ditangani"
+    },
+    {
+      "id": "L05",
+      "fasilitasId": "F05",
+      "deskripsi": "Air menetes dari unit AC bagian dalam.",
+      "tanggalLapor": "2026-11-19",
+      "status": "Dalam Penanganan"
+    },
+    {
+      "id": "L06",
+      "fasilitasId": "F06",
+      "deskripsi": "Sakelar lampu tidak berfungsi. Sakelar sudah diganti.",
+      "tanggalLapor": "2026-11-18",
+      "status": "Selesai"
+    }
+  ]
+}

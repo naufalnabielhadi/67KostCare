@@ -1,0 +1,10 @@
+{
+  "name": "kostcare67-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm ci --prefix application",
+    "start": "node application/backend/server.js",
+    "test": "npm --prefix application test"
+  }
+}

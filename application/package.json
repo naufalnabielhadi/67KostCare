@@ -1,0 +1,21 @@
+{
+  "name": "kostcare67",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pencatatan perawatan fasilitas kos",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

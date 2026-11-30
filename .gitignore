@@ -1,0 +1,17 @@
+node_modules/
+references/
+*.docx
+*.zip
+.env*
+*.log
+*.tmp
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*credentials*
+*token*
+.aws/
+.qa/
+Thumbs.db
